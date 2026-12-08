@@ -19,7 +19,8 @@ const BACKGROUND_MODES = [
 	{ value: 2, label: "Noise" },
 	{ value: 3, label: "Lava" },
 	{ value: 4, label: "Matrix" },
-	{ value: 5, label: "TOS" }
+	{ value: 5, label: "TOS" },
+	{ value: 7, label: "Demo" }
 ];
 
 // Firmware mode 0 (Solid) is no longer offered; the controls display it as this
