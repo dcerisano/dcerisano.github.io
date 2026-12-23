@@ -10,7 +10,7 @@ const FIRMWARE_REV_UUID     = "00002a26-0000-1000-8000-00805f9b34fb";
 const EXPECTED_FW_VERSION   = "0.3.0";
 // Background modes offered by the UI, keyed to the -0008 characteristic value
 // (mirror firmware patterns.h BackgroundMode enum: 0=SOLID, 1=PLASMA,
-// 2=STATIC, 3=LAVA, 4=MATRIX, 5=TOS). Drives the real background image
+// 2=STATIC, 3=LAVA, 4=MATRIX, 5=TOS, 7=DEMO, 8=SCROLLER). Drives the real background image
 // controls.
 // Mode 0 (Solid) is intentionally NOT offered — it is a flat tint with no
 // pattern — and a device reporting it falls back to SOLID_MODE_FALLBACK below.
@@ -20,7 +20,8 @@ const BACKGROUND_MODES = [
 	{ value: 3, label: "Lava" },
 	{ value: 4, label: "Matrix" },
 	{ value: 5, label: "TOS" },
-	{ value: 7, label: "Demo" }
+	{ value: 7, label: "Demo" },
+	{ value: 8, label: "Scroller" }
 ];
 
 // Firmware mode 0 (Solid) is no longer offered; the controls display it as this
